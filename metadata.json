@@ -1,0 +1,6 @@
+{
+  "name": "Synapse",
+  "description": "Next-Generation Enterprise Team Communication and Workspace Operating System with Real-Time Messaging, Knowledge Hub, Kanban Tasks, Visual Workflow Automation, and AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
